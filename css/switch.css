@@ -1,0 +1,373 @@
+:root{
+    --yasil:#54d154;
+}
+
+header{
+    background: url('../img/headbg.jpg') center/cover;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+}
+nav{
+    padding: 10px 30px 0 30px;
+}
+menu li a{
+    font:bold 1em "Proxima Nova";
+    color: #fff;
+}
+h1{
+    font:bold 2em "Montserrat";
+    color: #fff;
+    margin-bottom: 40px;
+}
+h2{
+    font:normal 1.3em "Montserrat";
+    letter-spacing: 4px;
+    color: #828181;
+    text-align: center;
+    text-transform: uppercase;
+}
+h3{
+    font:bold 1.5em "Proxima Nova";
+    color: #828181;
+    text-align: center;
+    margin: 20px 0;
+}
+h4{
+    font: 1em "Proxima Nova";
+    color: #fff;
+    text-align: center;
+}
+h5{
+    font: 1em "Proxima Nova";
+    color: #444444;
+    text-align: center;
+}
+hr{
+    border: none;
+    border-bottom: 2px solid #828181;
+    width: 40px;
+    
+}
+h6{
+    font: 1em "Myriad Pro";
+    color: #b7b3b3;
+    text-align: center;
+}
+#title a{
+    width: 200px;
+    height: 40px;
+    background-color: #54d154;
+    color: #fff;
+    border-radius: 40px;
+    font:normal 1.2em "Proxima Nova";
+    text-align: center;
+    padding: 10px 20px;
+}
+.bgqara{background-color: #333;}
+.bgag{background-color: #fff;}
+.bgyasil{background-color: var(--yasil);}
+.bgboz{background-color: #f1f1f1;}
+.bgyasil h2{color: #207b20;}
+.bgyasil h6{color: #2b9b2b;}
+.bgyasil hr{background: #207b20;}
+#bgkrisna{background: url('../img/krisna.jpg') center/cover;}
+#gabriel{background: url('../img/gabriel.png') center/cover;}
+#azik{background: url('../img/person.jpg') center/cover;}
+#zan{background: url('../img/zan.png') center/cover;}
+#faizal{background: url('../img/Faizal.jpg') center/cover;}
+.whatwedo{
+    padding: 40px 0;
+}
+#scrolbut{
+    background-color: #ecebea;
+    border-radius: 40px;
+    padding: 3px 5px;
+}
+.searchform{
+    background-color: #ecebea;
+    border-radius: 40px;
+     padding: 3px;
+}
+.searchform input{
+    border: none;
+    border-radius: 40px;
+    outline: none;
+     background-color: #ecebea;
+}
+#subbut{
+    background: transparent;
+    border: none;
+}
+.txtcenter{
+    text-align: center;
+}
+#viewbut{
+    width: 180px;
+    height: 40px;
+    background: #2b9b2b;
+    border-radius: 16px;
+    color: #fff;
+    padding: 10px;
+}
+.row{
+    display: flex;
+    flex-direction: column;
+    padding: 46px 0;
+    gap: 20px;
+}
+article{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 23px 0;
+}
+article p{
+    font:normal 1em "Montserrat";
+    color: #828181;
+    text-align: center;
+}
+.icons{
+    width: 136px;
+    height: 136px;
+    background-color: #e1f3e1;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.icons i{
+    font-size: 65px;
+    color: var(--yasil);
+}
+.learnbut{
+    width: 120px;
+    height: 30px;
+    background: var(--yasil);
+    border-radius: 14px;
+    text-align: center;
+    margin-top: 20px;
+    padding: 3px 0;
+    color: #fff;
+}
+.butongroup{
+   width: 270px;
+   margin: auto;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+  padding: 50px 0;
+}
+.butongroup button{
+     border: 1px solid #2b9b2b;
+     padding: 6px 20px;
+}
+.butongroup button:first-child{
+    border-radius: 13px 0 0 13px;
+}
+.butongroup button:last-child{border-radius: 0 13px 13px 0;}
+.clientbut{
+    text-align: center;
+}
+.clientbut a{
+    width: 180px;
+    height: 40px;
+    padding: 10px 0;
+    background-color: red;
+    display: inline-block;
+   border-radius: 17px;
+   font: 1.1em "Proxima Nova";
+    color: #a59d9d;
+    background: #dddcdc;
+}
+.works{
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+}
+.client{
+    padding: 10px 40px;
+}
+.our-work{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+.testimonial{
+    display: flex;
+    justify-content: center;
+    padding: 46px 0;
+}
+.testimonial span{
+    color: #e0dfdf;
+    font-size: 30px;
+}
+.col3{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 23px 0;
+    gap: 10px;
+}
+.test{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.team{
+    width: 120px;
+    height: 120px;
+    background-color: #fff;
+    border-radius: 50%;
+}
+.teamline{
+    width: 1px;
+    height: 70px;
+    border: none;
+    border-left:1px solid #207b20;
+}
+.col2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.teamicon{
+    width: 80px;
+    height: 28px;
+    background: #c6e9c6;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.fa-dribbble{color: #ea4c89;}
+.fa-behance{color: #0061ff;}
+.fa-twitter{color: #00aced;}
+.workus{
+    background: #3eba3e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px 0;
+}
+.workus a{
+    width: 174px;
+    height: 40px;
+    background: #54d154;
+    color: #fff;
+    border-radius: 15px;
+    text-align: center;
+    padding: 10px 0;
+    font:normal 1.2em "Proxima Nova";
+}
+.padd{
+    padding: 40px 0 0 0;
+}
+.posts{
+    display: flex;
+    gap: 10px;
+}
+.posts h6{
+ font:normal 1em "Montserrat";
+color: #ccc;
+}
+.posts img{
+    width: 53px;
+    height: 53px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.posts p{
+    display: inline-block;
+    padding: 4px;
+   text-align: start;
+   background-color: #54d154;
+   border-radius: 3px;
+   color: #fff;
+   
+}
+#about-desc{
+    font: 1em  "Proxima Nova";
+    color: #ccc;
+}
+ul li a{
+    font: normal 0.9em "Proxima Nova";
+    color: #ccc;
+}
+#contactform{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: none;
+}
+#contactform .txtinp,#contactform textarea{
+    background: #444;
+    padding: 10px 13px;
+    border: none;
+    outline: none;
+}
+#contactform input:first-child{border-radius: 5px 5px 0 0;}
+#contactform input:last-child{border-radius: 0 0 5px 5px;}
+textarea{
+    color: #777;
+}
+#sendbtn{
+    background: #2b9b2b;
+    color: white;
+     padding: 10px 13px;
+    border: none;
+    outline: none;
+}
+.bgtund{
+    background-color: #111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 0;
+}
+.bgtund p{
+    color: white;
+}
+@media only screen and (min-width:768px){
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+menu{
+    order: -1;
+    display: flex;
+}
+menu li{
+    padding: 0 10px;
+}
+h1{
+    font-size: 3.4em;
+}
+.container{
+    max-width: 980px;
+    margin: auto;
+}
+.row{
+   flex-direction: row;
+}
+article{
+    width: 33%;
+}
+.col2{
+    width: 20%;
+}
+.col3{
+    width: 33%;
+}
+.active,.butongroup button:hover{
+    background: #2b9b2b;
+    color: #fff;
+}
+}
